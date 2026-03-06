@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//wsl$/Ubuntu/home/rafael/anaconda3/envs/**)",
+      "Read(//wsl$/Ubuntu/home/rafael/anaconda3/envs/sleap311/lib/python3.11/site-packages/**)"
+    ]
+  }
+}
